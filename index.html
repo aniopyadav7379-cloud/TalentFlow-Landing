@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TalentFlow — AI Hiring Copilot for Modern Teams</title>
+<meta name="description" content="TalentFlow is an AI recruitment copilot that scores, shortlists, and schedules candidates so your team hires faster, fairer, and with less busywork." />
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/typography.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/navbar.css" />
+<link rel="stylesheet" href="css/hero.css" />
+<link rel="stylesheet" href="css/features.css" />
+<link rel="stylesheet" href="css/timeline.css" />
+<link rel="stylesheet" href="css/pricing.css" />
+<link rel="stylesheet" href="css/testimonials.css" />
+<link rel="stylesheet" href="css/faq.css" />
+<link rel="stylesheet" href="css/footer.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__brand">
+      <svg class="ring-mini" viewBox="0 0 40 40">
+        <defs>
+          <linearGradient id="ringGradientMini" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB" />
+            <stop offset="100%" stop-color="#7C3AED" />
+          </linearGradient>
+        </defs>
+        <circle class="track" cx="20" cy="20" r="14" />
+        <circle class="value" cx="20" cy="20" r="14" />
+      </svg>
+      TalentFlow
+    </a>
+
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="#home" class="is-active">Home</a>
+      <a href="features.html">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="theme-toggle" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+        <span class="theme-toggle__dot">◐</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Get a Demo</a>
+      <button class="navbar__burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="navbar__overlay"></div>
+<nav class="navbar__mobile" aria-label="Mobile">
+  <a href="#home">Home</a>
+  <a href="features.html">Features</a>
+  <a href="#how-it-works">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#faq">FAQ</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-block">Get a Demo</a>
+</nav>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">✦ AI Hiring Copilot</span>
+        <h1>Hire the right person, <span class="text-gradient">not just the first one.</span></h1>
+        <p class="lead">TalentFlow reads every resume, scores every candidate against the role that matters, and hands your recruiters a ranked shortlist by breakfast — so great hires stop slipping through the cracks.</p>
+
+        <div class="hero__cta">
+          <a href="contact.html" class="btn btn-primary">Start Free Trial</a>
+          <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+        </div>
+
+        <div class="hero__trust">
+          <div class="avatars" aria-hidden="true">
+            <span>JK</span><span>MS</span><span>AR</span><span>+</span>
+          </div>
+          <span>Trusted by 500+ talent teams shipping faster hires</span>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__floaty hero__floaty--1 glass card">
+          <span class="dot pulse-dot"></span> Resume parsed in 1.2s
+        </div>
+        <div class="hero__floaty hero__floaty--2 glass card">
+          🗓 Interview auto-scheduled
+        </div>
+        <div class="hero__floaty hero__floaty--3 glass card">
+          ⚖ Bias check passed
+        </div>
+
+        <div class="match-ring">
+          <svg viewBox="0 0 260 260">
+            <defs>
+              <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="55%" stop-color="#7C3AED" />
+                <stop offset="100%" stop-color="#06B6D4" />
+              </linearGradient>
+            </defs>
+            <circle class="ring-track" cx="130" cy="130" r="120" />
+            <circle class="ring-value" cx="130" cy="130" r="120" />
+          </svg>
+          <div class="match-ring__label">
+            <span class="score">94%</span>
+            <span class="score-tag">Match score · Senior PM role</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="container stats__grid reveal-group">
+      <div class="stat">
+        <h3>68%</h3>
+        <p>Faster time-to-shortlist</p>
+      </div>
+      <div class="stat">
+        <h3>500+</h3>
+        <p>Hiring teams onboard</p>
+      </div>
+      <div class="stat">
+        <h3>2.1M</h3>
+        <p>Resumes scored to date</p>
+      </div>
+      <div class="stat">
+        <h3>4.9/5</h3>
+        <p>Average recruiter rating</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section-pad" id="features">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Features</span>
+        <h2>Everything your hiring loop was missing</h2>
+        <p>Four AI agents work behind the scenes so your team spends time talking to people, not scanning PDFs.</p>
+      </div>
+
+      <div class="features__grid reveal-group">
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"/></svg>
+          </div>
+          <h3>Fair Match Scoring</h3>
+          <p>Every candidate is scored against the actual role requirements, with Enkrypt AI fairness guardrails checking for bias in real time.</p>
+          <span class="feature-card__tag">→ Powered by 4 AI agents</span>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v4H4zM4 10h10v4H4zM4 16h13v4H4z"/></svg>
+          </div>
+          <h3>Resume Intelligence</h3>
+          <p>Parses resumes in any format and structures skills, experience, and career trajectory into searchable candidate profiles.</p>
+          <span class="feature-card__tag">→ Sub 2-second parsing</span>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3>Smart Scheduling</h3>
+          <p>Finds overlapping availability across panels and candidates, then sends invites — no more email tag.</p>
+          <span class="feature-card__tag">→ Syncs with your calendar</span>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l4-8h10l4 8-9 9-9-9zM3 12h18"/></svg>
+          </div>
+          <h3>Pipeline Analytics</h3>
+          <p>See drop-off by stage, source quality, and time-to-hire trends across every open requisition.</p>
+          <span class="feature-card__tag">→ Live dashboards</span>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 10h8M8 14h5M21 12a9 9 0 11-3.5-7.1L21 3v4.9z"/></svg>
+          </div>
+          <h3>Recruiter Copilot Chat</h3>
+          <p>Ask "who's our strongest backend candidate this week" in plain language and get a ranked answer, instantly.</p>
+          <span class="feature-card__tag">→ Natural language search</span>
+        </div>
+
+        <div class="card feature-card">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6L4 9l6-1 2-6z"/></svg>
+          </div>
+          <h3>Vector-Based Search</h3>
+          <p>Qdrant-backed semantic search surfaces the right past applicant even when their resume never used your keywords.</p>
+          <span class="feature-card__tag">→ Search by meaning, not keywords</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section-pad bg-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>From job post to shortlist in four steps</h2>
+        <p>An ordered pipeline — each stage hands off cleanly to the next, so nothing sits in an inbox.</p>
+      </div>
+
+      <div class="timeline reveal-group">
+        <div class="timeline__step">
+          <div class="timeline__marker">1</div>
+          <h4>Post the role</h4>
+          <p>Describe the job once; TalentFlow drafts the requirements and scoring rubric for you.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker">2</div>
+          <h4>Candidates apply</h4>
+          <p>Applications flow in from your careers page, job boards, or referrals — all in one inbox.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker">3</div>
+          <h4>AI scores & ranks</h4>
+          <p>Each resume is parsed, scored against the rubric, and checked for fairness before ranking.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker">4</div>
+          <h4>You interview & hire</h4>
+          <p>Review the shortlist, auto-schedule interviews, and make the offer — all from one dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT PREVIEW + AI FEATURES ============ -->
+  <section class="section-pad">
+    <div class="container ai-split">
+      <div class="ai-split__visual reveal-scale">
+        <div class="device-mock">
+          <div class="device-mock__bar"><span></span><span></span><span></span></div>
+          <div class="device-mock__row">
+            <span>Amara Chen — Senior PM</span>
+            <span class="pill pill--high">96% match</span>
+          </div>
+          <div class="device-mock__row">
+            <span>Diego Ruiz — Senior PM</span>
+            <span class="pill pill--high">91% match</span>
+          </div>
+          <div class="device-mock__row">
+            <span>Priya Nandan — Senior PM</span>
+            <span class="pill pill--mid">78% match</span>
+          </div>
+          <div class="device-mock__row">
+            <span>Sam Okafor — Senior PM</span>
+            <span class="pill pill--low">54% match</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-split__content">
+        <span class="eyebrow">Under the hood</span>
+        <h2>Four AI agents, one shared understanding of your roles</h2>
+        <div class="ai-split__list mt-lg">
+          <div class="ai-split__item">
+            <span class="num">01</span>
+            <div>
+              <h4>Sourcing Agent</h4>
+              <p>Continuously pulls and de-duplicates candidates across every channel you use.</p>
+            </div>
+          </div>
+          <div class="ai-split__item">
+            <span class="num">02</span>
+            <div>
+              <h4>Screening Agent</h4>
+              <p>Applies your rubric consistently, so two similar candidates get comparable scores.</p>
+            </div>
+          </div>
+          <div class="ai-split__item">
+            <span class="num">03</span>
+            <div>
+              <h4>Fairness Agent</h4>
+              <p>Runs Enkrypt AI checks on scoring patterns to flag and correct emerging bias.</p>
+            </div>
+          </div>
+          <div class="ai-split__item">
+            <span class="num">04</span>
+            <div>
+              <h4>Scheduling Agent</h4>
+              <p>Coordinates panels and candidates automatically once a shortlist is approved.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING PREVIEW ============ -->
+  <section class="section-pad bg-alt" id="pricing">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple plans that scale with your hiring</h2>
+        <p>Start free. Upgrade when your pipeline grows.</p>
+      </div>
+      <div class="text-center reveal">
+        <a href="pricing.html" class="btn btn-primary">View Full Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>Recruiters don't miss the spreadsheet</h2>
+      </div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-slider__track">
+          <blockquote class="testimonial-card is-active">
+            <p class="testimonial-card__quote">"We went from a 6-week shortlist process to under 10 days. The match scores actually match our gut instinct once we trust them."</p>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar">JK</span>
+              <div>
+                <p class="name">Jasmine Kaur</p>
+                <p class="role">Head of Talent, Northwind Labs</p>
+              </div>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__quote">"The fairness guardrails were the deciding factor for our team. We can finally show our board how scoring decisions are made."</p>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar">MS</span>
+              <div>
+                <p class="name">Marcus Stein</p>
+                <p class="role">VP People, Fieldstone</p>
+              </div>
+            </div>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__quote">"Our recruiters ask the copilot questions instead of digging through folders. It's the first tool the whole team actually opens daily."</p>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar">AR</span>
+              <div>
+                <p class="name">Aditi Rao</p>
+                <p class="role">Talent Ops Lead, Vertex Systems</p>
+              </div>
+            </div>
+          </blockquote>
+        </div>
+
+        <div class="testimonial-slider__nav">
+          <button class="testimonial-slider__arrow testimonial-slider__arrow--prev" aria-label="Previous testimonial">←</button>
+          <div class="testimonial-slider__dots"></div>
+          <button class="testimonial-slider__arrow testimonial-slider__arrow--next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section-pad bg-alt" id="faq">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions, answered</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Does TalentFlow replace our ATS?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>No — TalentFlow sits alongside your existing ATS and enriches it with scoring, ranking, and scheduling. Most teams connect it in under a day.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            How does the fairness guardrail work?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Every scoring pass runs through Enkrypt AI's fairness checks, which flag score drift across protected attributes so your team can review and correct it before a shortlist goes out.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Can candidates see their match score?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>That's configurable per workspace. Some teams share a simplified fit summary with candidates; others keep scoring internal to the recruiting team.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            What happens after my free trial ends?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>You'll get a reminder five days before it ends. If you don't upgrade, your workspace switches to read-only — nothing is deleted.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section-pad-sm">
+    <div class="cta-band reveal">
+      <h2>Ready to see your own shortlist by tomorrow?</h2>
+      <p>Set up takes about 15 minutes. No credit card required for the trial.</p>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn-primary">Start Free Trial</a>
+        <a href="pricing.html" class="btn btn-ghost">Compare Plans</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="footer__brand">
+        <svg class="ring-mini" viewBox="0 0 40 40">
+          <circle class="track" cx="20" cy="20" r="14" />
+          <circle class="value" cx="20" cy="20" r="14" />
+        </svg>
+        TalentFlow
+      </a>
+      <p>The AI hiring copilot that scores, shortlists, and schedules — so your team can focus on people, not paperwork.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter / X">𝕏</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Product</h4>
+      <div class="footer__links">
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <div class="footer__links">
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Legal</h4>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="current-year">2026</span> TalentFlow AI. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Status</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/darkmode.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/accordion.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/form.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

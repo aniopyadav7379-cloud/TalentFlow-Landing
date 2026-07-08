@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pricing — TalentFlow</title>
+<meta name="description" content="Simple, transparent TalentFlow pricing that scales with your hiring volume. Start free, upgrade anytime." />
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/typography.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/navbar.css" />
+<link rel="stylesheet" href="css/hero.css" />
+<link rel="stylesheet" href="css/features.css" />
+<link rel="stylesheet" href="css/timeline.css" />
+<link rel="stylesheet" href="css/pricing.css" />
+<link rel="stylesheet" href="css/testimonials.css" />
+<link rel="stylesheet" href="css/faq.css" />
+<link rel="stylesheet" href="css/footer.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress"></div>
+
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__brand">
+      <svg class="ring-mini" viewBox="0 0 40 40">
+        <defs>
+          <linearGradient id="ringGradientMini" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB" />
+            <stop offset="100%" stop-color="#7C3AED" />
+          </linearGradient>
+        </defs>
+        <circle class="track" cx="20" cy="20" r="14" />
+        <circle class="value" cx="20" cy="20" r="14" />
+      </svg>
+      TalentFlow
+    </a>
+
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="index.html#how-it-works">How It Works</a>
+      <a href="pricing.html" class="is-active">Pricing</a>
+      <a href="index.html#testimonials">Testimonials</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="theme-toggle" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+        <span class="theme-toggle__dot">◐</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Get a Demo</a>
+      <button class="navbar__burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="navbar__overlay"></div>
+<nav class="navbar__mobile" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="index.html#how-it-works">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="index.html#testimonials">Testimonials</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-block">Get a Demo</a>
+</nav>
+
+<main id="main">
+
+  <section class="hero" style="padding-bottom: var(--space-lg);">
+    <div class="container text-center reveal" style="max-width: 680px; margin-inline:auto;">
+      <span class="badge">✦ Pricing</span>
+      <h1>Plans that grow <span class="text-gradient">with your pipeline.</span></h1>
+      <p class="lead" style="margin-inline:auto;">No setup fees. Cancel anytime. All plans include the Screening and Fairness agents.</p>
+    </div>
+  </section>
+
+  <section class="section-pad-sm" id="plans">
+    <div class="container">
+
+      <div class="pricing__toggle reveal">
+        <span class="is-active" id="label-monthly">Monthly</span>
+        <button class="pricing__switch" id="pricing-switch" role="switch" aria-checked="false" aria-label="Toggle yearly billing">
+          <span class="dot"></span>
+        </button>
+        <span id="label-yearly">Yearly</span>
+        <span class="pricing__save">Save 20%</span>
+      </div>
+
+      <div class="pricing__grid reveal-group">
+        <div class="card price-card">
+          <h3>Starter</h3>
+          <p class="price-card__tagline">For small teams hiring occasionally.</p>
+          <div class="price-card__amount">
+            <span class="value price-monthly">$0</span>
+            <span class="value price-yearly hidden">$0</span>
+            <span class="period">/ month</span>
+          </div>
+          <ul class="price-card__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Up to 2 active roles</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Screening & Fairness agents</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 100 resumes / month</li>
+            <li class="disabled"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Smart Scheduling agent</li>
+            <li class="disabled"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Pipeline analytics</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline btn-block">Start Free</a>
+        </div>
+
+        <div class="card price-card price-card--highlight">
+          <span class="price-card__badge">
+            <svg class="mini-ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#fff" stroke-width="4" opacity="0.5"/><circle cx="20" cy="20" r="16" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="80" stroke-dashoffset="20"/></svg>
+            Most Popular
+          </span>
+          <h3>Growth</h3>
+          <p class="price-card__tagline">For teams hiring across multiple roles.</p>
+          <div class="price-card__amount">
+            <span class="value price-monthly">$79</span>
+            <span class="value price-yearly hidden">$63</span>
+            <span class="period">/ month, per seat</span>
+          </div>
+          <ul class="price-card__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Up to 15 active roles</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> All 4 AI agents included</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 2,000 resumes / month</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Pipeline analytics dashboard</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Priority email support</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-block">Start Free Trial</a>
+        </div>
+
+        <div class="card price-card">
+          <h3>Enterprise</h3>
+          <p class="price-card__tagline">For high-volume hiring across regions.</p>
+          <div class="price-card__amount">
+            <span class="value">Custom</span>
+          </div>
+          <ul class="price-card__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Unlimited active roles</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Unlimited resumes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Custom fairness policies</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> SSO & audit logs</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Dedicated success manager</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline btn-block">Talk to Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm bg-alt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Pricing questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Is there a free trial on paid plans?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yes, Growth includes a 14-day free trial with full access to all four agents — no credit card required to start.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            What counts as an "active role"?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Any open requisition currently accepting or scoring candidates. Closed or paused roles don't count against your limit.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Can I switch plans later?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yes, upgrades apply immediately and downgrades take effect at the start of your next billing cycle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm">
+    <div class="cta-band reveal">
+      <h2>Still deciding on a plan?</h2>
+      <p>Talk to us for 15 minutes and we'll recommend the right fit for your hiring volume.</p>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn-primary">Talk to Sales</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="footer__brand">
+        <svg class="ring-mini" viewBox="0 0 40 40">
+          <circle class="track" cx="20" cy="20" r="14" />
+          <circle class="value" cx="20" cy="20" r="14" />
+        </svg>
+        TalentFlow
+      </a>
+      <p>The AI hiring copilot that scores, shortlists, and schedules — so your team can focus on people, not paperwork.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter / X">𝕏</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Product</h4>
+      <div class="footer__links">
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <div class="footer__links">
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Legal</h4>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="current-year">2026</span> TalentFlow AI. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Status</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/darkmode.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/accordion.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/form.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Pricing toggle (page-specific, small enough to inline rather than
+  // adding a 15th JS file for one interaction)
+  (function () {
+    const toggle = document.getElementById("pricing-switch");
+    const labelMonthly = document.getElementById("label-monthly");
+    const labelYearly = document.getElementById("label-yearly");
+    const monthlyEls = document.querySelectorAll(".price-monthly");
+    const yearlyEls = document.querySelectorAll(".price-yearly");
+
+    toggle.addEventListener("click", () => {
+      const isYearly = toggle.classList.toggle("is-yearly");
+      toggle.setAttribute("aria-checked", isYearly);
+      labelMonthly.classList.toggle("is-active", !isYearly);
+      labelYearly.classList.toggle("is-active", isYearly);
+      monthlyEls.forEach((el) => el.classList.toggle("hidden", isYearly));
+      yearlyEls.forEach((el) => el.classList.toggle("hidden", !isYearly));
+    });
+  })();
+</script>
+</body>
+</html>

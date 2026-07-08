@@ -1,0 +1,112 @@
+/* =========================================================
+   variables.css — Design Tokens
+   TalentFlow: AI recruitment copilot.
+   Signature element: the "Match Ring" — a radial progress
+   ring representing an AI match score. It recurs in the
+   hero, the stats bar, feature icons and the pricing
+   highlight, tying the whole site to the product's core
+   idea — quantified, visible fit between people and roles.
+========================================================= */
+
+:root {
+  /* ---- Brand colors (fixed by brief) ---- */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-light: #60a5fa;
+  --color-secondary: #7c3aed;
+  --color-accent: #06b6d4;
+  --color-success: #22c55e;
+  --color-dark: #0f172a;
+  --color-light: #f8fafc;
+
+  /* ---- Derived surfaces ---- */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f4f7fd;
+  --color-bg-dark: var(--color-dark);
+  --color-surface: #ffffff;
+  --color-surface-alt: #eef2fb;
+  --color-border: #e2e8f0;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-inverse: #f8fafc;
+  --color-text-inverse-muted: #cbd5e1;
+
+  /* ---- Gradients ---- */
+  --gradient-hero: linear-gradient(135deg, #2563eb 0%, #7c3aed 55%, #06b6d4 100%);
+  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  --gradient-accent: linear-gradient(135deg, var(--color-accent), var(--color-primary));
+  --gradient-mesh: radial-gradient(at 20% 20%, rgba(37, 99, 235, 0.18) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(124, 58, 237, 0.16) 0px, transparent 50%),
+    radial-gradient(at 90% 80%, rgba(6, 182, 212, 0.15) 0px, transparent 50%);
+
+  /* ---- Typography ---- */
+  --font-heading: "Poppins", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 3rem;
+  --fs-4xl: 3.75rem;
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-normal: 1.6;
+
+  /* ---- Spacing scale ---- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3.25rem;
+  --space-2xl: 5rem;
+  --space-3xl: 7.5rem;
+
+  /* ---- Radii & shadows ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.14);
+  --shadow-glow: 0 0 0 1px rgba(37, 99, 235, 0.15), 0 20px 45px rgba(37, 99, 235, 0.18);
+
+  /* ---- Glass ---- */
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-blur: blur(18px);
+
+  /* ---- Layout ---- */
+  --container-width: 1200px;
+  --nav-height: 76px;
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---- Dark mode overrides ---- */
+html[data-theme="dark"] {
+  --color-bg: #0b1220;
+  --color-bg-alt: #0f172a;
+  --color-surface: #131c2e;
+  --color-surface-alt: #17223a;
+  --color-border: #223049;
+  --color-text: #f1f5f9;
+  --color-text-muted: #a7b4c8;
+  --color-text-inverse: #f8fafc;
+  --color-text-inverse-muted: #94a3b8;
+
+  --glass-bg: rgba(19, 28, 46, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+}

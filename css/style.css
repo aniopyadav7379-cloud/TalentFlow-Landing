@@ -1,0 +1,51 @@
+/* =========================================================
+   style.css
+   This file is intentionally small. Every page links the
+   full stylesheet chain directly, in this cascade order:
+
+   1. reset.css        – strip browser defaults
+   2. variables.css     – design tokens (colors, type, spacing)
+   3. typography.css    – font faces & text rules
+   4. layout.css         – containers, grid, buttons, cards
+   5. navbar.css
+   6. hero.css
+   7. features.css
+   8. timeline.css
+   9. pricing.css
+   10. testimonials.css
+   11. faq.css
+   12. footer.css
+   13. animations.css
+   14. responsive.css    – breakpoint overrides, loaded last
+   15. style.css         – page-level odds and ends (this file)
+
+   Keeping each concern in its own file makes the project easy
+   to extend (e.g. swapping pricing.css when TalentFlow AI's
+   real billing page is ready) without touching unrelated CSS.
+========================================================= */
+
+img {
+  border-radius: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-alt);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Page load fade, keeps first paint calm */
+body {
+  animation: fade-in 0.4s ease;
+}

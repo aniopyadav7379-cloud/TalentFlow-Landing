@@ -1,0 +1,81 @@
+/* =========================================================
+   animations.css
+========================================================= */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.35); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 99, 235, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+}
+
+/* Scroll reveal — toggled via IntersectionObserver in animation.js */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--transition-slow), transform 0.7s var(--transition-slow);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.6s var(--transition-slow), transform 0.6s var(--transition-slow);
+}
+
+.reveal-scale.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger children of a revealed group */
+.reveal-group.is-visible > * {
+  animation: fade-up 0.6s var(--transition-slow) both;
+}
+
+.reveal-group.is-visible > *:nth-child(1) { animation-delay: 0.05s; }
+.reveal-group.is-visible > *:nth-child(2) { animation-delay: 0.15s; }
+.reveal-group.is-visible > *:nth-child(3) { animation-delay: 0.25s; }
+.reveal-group.is-visible > *:nth-child(4) { animation-delay: 0.35s; }
+.reveal-group.is-visible > *:nth-child(5) { animation-delay: 0.45s; }
+.reveal-group.is-visible > *:nth-child(6) { animation-delay: 0.55s; }
+
+.pulse-dot {
+  animation: pulse-ring 2.4s infinite;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-scale,
+  .hero__floaty,
+  .match-ring .ring-value {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,157 @@
+/* =========================================================
+   pricing.css
+========================================================= */
+
+.pricing__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.pricing__toggle span {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.pricing__toggle span.is-active {
+  color: var(--color-text);
+}
+
+.pricing__switch {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+}
+
+.pricing__switch .dot {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  transition: transform var(--transition-base);
+}
+
+.pricing__switch.is-yearly .dot {
+  transform: translateX(24px);
+}
+
+.pricing__save {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--color-success);
+  background: rgba(34, 197, 94, 0.12);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill);
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  align-items: stretch;
+}
+
+.price-card {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.price-card--highlight {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
+    var(--gradient-primary) border-box;
+  transform: scale(1.03);
+  box-shadow: var(--shadow-lg);
+}
+
+.price-card--highlight .price-card__badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gradient-primary);
+  color: #fff;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.price-card__badge .mini-ring {
+  width: 14px;
+  height: 14px;
+}
+
+.price-card h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.price-card__tagline {
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-md);
+}
+
+.price-card__amount {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: var(--space-lg);
+}
+
+.price-card__amount .value {
+  font-family: var(--font-heading);
+  font-size: var(--fs-3xl);
+  font-weight: 800;
+}
+
+.price-card__amount .period {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.price-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  flex-grow: 1;
+}
+
+.price-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.price-card__list li svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--color-success);
+  margin-top: 2px;
+}
+
+.price-card__list li.disabled {
+  opacity: 0.45;
+}
+
+.price-card__list li.disabled svg {
+  color: var(--color-text-muted);
+}

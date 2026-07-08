@@ -1,0 +1,116 @@
+/* =========================================================
+   testimonials.css
+========================================================= */
+
+.testimonial-slider {
+  position: relative;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.testimonial-slider__track {
+  position: relative;
+  min-height: 260px;
+}
+
+.testimonial-card {
+  position: absolute;
+  inset: 0;
+  padding: var(--space-xl);
+  text-align: center;
+  opacity: 0;
+  transform: translateX(24px);
+  pointer-events: none;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.testimonial-card.is-active {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+  position: relative;
+}
+
+.testimonial-card__quote {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  line-height: var(--lh-snug);
+  color: var(--color-text);
+  margin-bottom: var(--space-lg);
+}
+
+.testimonial-card__person {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.testimonial-card__avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+
+.testimonial-card__person .name {
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.testimonial-card__person .role {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.testimonial-slider__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.testimonial-slider__arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.testimonial-slider__arrow:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+.testimonial-slider__dots {
+  display: flex;
+  gap: 8px;
+}
+
+.testimonial-slider__dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: background var(--transition-fast), width var(--transition-fast);
+}
+
+.testimonial-slider__dots button.is-active {
+  background: var(--gradient-primary);
+  width: 22px;
+  border-radius: var(--radius-pill);
+}

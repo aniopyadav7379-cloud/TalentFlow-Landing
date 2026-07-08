@@ -1,0 +1,132 @@
+/* =========================================================
+   features.css
+========================================================= */
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.feature-card {
+  padding: var(--space-lg);
+}
+
+.feature-card__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-md);
+  background: var(--gradient-primary);
+  color: #fff;
+}
+
+.feature-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.feature-card h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.feature-card p {
+  font-size: var(--fs-sm);
+}
+
+.feature-card__tag {
+  margin-top: var(--space-md);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* --- AI features split (image/mock + copy list) --- */
+.ai-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+.ai-split__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.ai-split__item {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.ai-split__item .num {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-alt);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+}
+
+.ai-split__item h4 {
+  margin-bottom: 0.2rem;
+}
+
+.ai-split__item p {
+  font-size: var(--fs-sm);
+}
+
+/* Product preview device mock */
+.device-mock {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.device-mock__bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: var(--space-md);
+}
+
+.device-mock__bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-border);
+}
+
+.device-mock__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-alt);
+  margin-bottom: var(--space-sm);
+  font-size: var(--fs-xs);
+}
+
+.device-mock__row .pill {
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+.pill--high { background: rgba(34, 197, 94, 0.15); color: #16803c; }
+.pill--mid { background: rgba(37, 99, 235, 0.14); color: var(--color-primary-dark); }
+.pill--low { background: rgba(124, 58, 237, 0.14); color: var(--color-secondary); }

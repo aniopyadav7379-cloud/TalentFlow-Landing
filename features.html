@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Features — TalentFlow</title>
+<meta name="description" content="Explore TalentFlow's AI agents for sourcing, screening, fairness, and scheduling — built to take busywork out of hiring." />
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+<link rel="stylesheet" href="css/reset.css" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/typography.css" />
+<link rel="stylesheet" href="css/layout.css" />
+<link rel="stylesheet" href="css/navbar.css" />
+<link rel="stylesheet" href="css/hero.css" />
+<link rel="stylesheet" href="css/features.css" />
+<link rel="stylesheet" href="css/timeline.css" />
+<link rel="stylesheet" href="css/pricing.css" />
+<link rel="stylesheet" href="css/testimonials.css" />
+<link rel="stylesheet" href="css/faq.css" />
+<link rel="stylesheet" href="css/footer.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress"></div>
+
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__brand">
+      <svg class="ring-mini" viewBox="0 0 40 40">
+        <defs>
+          <linearGradient id="ringGradientMini" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB" />
+            <stop offset="100%" stop-color="#7C3AED" />
+          </linearGradient>
+        </defs>
+        <circle class="track" cx="20" cy="20" r="14" />
+        <circle class="value" cx="20" cy="20" r="14" />
+      </svg>
+      TalentFlow
+    </a>
+
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="features.html" class="is-active">Features</a>
+      <a href="index.html#how-it-works">How It Works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="index.html#testimonials">Testimonials</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <button class="theme-toggle" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+        <span class="theme-toggle__dot">◐</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Get a Demo</a>
+      <button class="navbar__burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="navbar__overlay"></div>
+<nav class="navbar__mobile" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="index.html#how-it-works">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="index.html#testimonials">Testimonials</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary btn-block">Get a Demo</a>
+</nav>
+
+<main id="main">
+
+  <section class="hero" style="padding-bottom: var(--space-xl);">
+    <div class="container text-center reveal" style="max-width: 720px; margin-inline:auto;">
+      <span class="badge">✦ Full Feature Set</span>
+      <h1>Every part of your hiring loop, <span class="text-gradient">covered by AI.</span></h1>
+      <p class="lead" style="margin-inline:auto;">From the first application to the signed offer, four specialized agents keep your pipeline moving and your decisions fair.</p>
+    </div>
+  </section>
+
+  <section class="section-pad-sm" id="sourcing">
+    <div class="container ai-split">
+      <div class="ai-split__content reveal">
+        <span class="eyebrow">Sourcing Agent</span>
+        <h2>Every application, one clean pipeline</h2>
+        <p>Candidates arrive from your careers page, job boards, and referral links. The Sourcing Agent normalizes every profile into one format and removes duplicates automatically, so recruiters see one clean list instead of five browser tabs.</p>
+        <ul class="price-card__list mt-lg">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Connects to job boards and your careers page</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Auto-deduplicates repeat applicants</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Tags source quality for reporting</li>
+        </ul>
+      </div>
+      <div class="ai-split__visual reveal-scale">
+        <div class="device-mock">
+          <div class="device-mock__bar"><span></span><span></span><span></span></div>
+          <div class="device-mock__row"><span>Careers page</span><span class="pill pill--high">142 new</span></div>
+          <div class="device-mock__row"><span>LinkedIn Jobs</span><span class="pill pill--mid">88 new</span></div>
+          <div class="device-mock__row"><span>Referrals</span><span class="pill pill--low">12 new</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm bg-alt" id="screening">
+    <div class="container ai-split">
+      <div class="ai-split__visual reveal-scale">
+        <div class="match-ring" style="width:220px;height:220px;">
+          <svg viewBox="0 0 260 260">
+            <defs>
+              <linearGradient id="ringGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="55%" stop-color="#7C3AED" />
+                <stop offset="100%" stop-color="#06B6D4" />
+              </linearGradient>
+            </defs>
+            <circle class="ring-track" cx="130" cy="130" r="120" />
+            <circle class="ring-value" cx="130" cy="130" r="120" style="stroke:url(#ringGradient2);" />
+          </svg>
+          <div class="match-ring__label">
+            <span class="score">88%</span>
+            <span class="score-tag">Rubric fit</span>
+          </div>
+        </div>
+      </div>
+      <div class="ai-split__content reveal">
+        <span class="eyebrow">Screening Agent</span>
+        <h2>The same rubric, applied consistently</h2>
+        <p>Instead of one recruiter skimming resumes differently than another, the Screening Agent scores every candidate against the same weighted rubric — skills, experience, and role-specific signals — so rankings stay comparable across a whole requisition.</p>
+        <ul class="price-card__list mt-lg">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Custom rubric per role</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Explains each score in plain language</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Learns from recruiter overrides</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm" id="fairness">
+    <div class="container ai-split">
+      <div class="ai-split__content reveal">
+        <span class="eyebrow">Fairness Agent</span>
+        <h2>Bias checked before a shortlist ships</h2>
+        <p>Powered by Enkrypt AI guardrails, the Fairness Agent monitors scoring patterns across protected attributes and flags drift — so your team can review and correct it before, not after, a decision is made.</p>
+        <ul class="price-card__list mt-lg">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Continuous fairness monitoring</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Audit trail for every shortlist</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Exportable compliance reports</li>
+        </ul>
+      </div>
+      <div class="ai-split__visual reveal-scale">
+        <div class="device-mock">
+          <div class="device-mock__bar"><span></span><span></span><span></span></div>
+          <div class="device-mock__row"><span>Gender score parity</span><span class="pill pill--high">Passed</span></div>
+          <div class="device-mock__row"><span>Age-related terms</span><span class="pill pill--high">Passed</span></div>
+          <div class="device-mock__row"><span>Education weighting</span><span class="pill pill--mid">Review</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm bg-alt" id="scheduling">
+    <div class="container ai-split">
+      <div class="ai-split__visual reveal-scale">
+        <div class="device-mock">
+          <div class="device-mock__bar"><span></span><span></span><span></span></div>
+          <div class="device-mock__row"><span>Panel: Priya, Sam, Jordan</span><span class="pill pill--high">Matched</span></div>
+          <div class="device-mock__row"><span>Candidate: Amara Chen</span><span class="pill pill--high">Thu 2:30 PM</span></div>
+          <div class="device-mock__row"><span>Invite sent</span><span class="pill pill--mid">Awaiting reply</span></div>
+        </div>
+      </div>
+      <div class="ai-split__content reveal">
+        <span class="eyebrow">Scheduling Agent</span>
+        <h2>No more back-and-forth over calendars</h2>
+        <p>Once a shortlist is approved, the Scheduling Agent finds overlapping availability between the panel and the candidate and sends the invite — with automatic reminders and reschedule handling.</p>
+        <ul class="price-card__list mt-lg">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Syncs with Google & Outlook calendars</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Handles multi-panel interviews</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Auto-reschedules on conflicts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm">
+    <div class="cta-band reveal">
+      <h2>See these agents work on your own roles</h2>
+      <p>Book a 20-minute walkthrough with a real requisition from your pipeline.</p>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn-primary">Book a Demo</a>
+        <a href="pricing.html" class="btn btn-ghost">View Pricing</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="footer__brand">
+        <svg class="ring-mini" viewBox="0 0 40 40">
+          <circle class="track" cx="20" cy="20" r="14" />
+          <circle class="value" cx="20" cy="20" r="14" />
+        </svg>
+        TalentFlow
+      </a>
+      <p>The AI hiring copilot that scores, shortlists, and schedules — so your team can focus on people, not paperwork.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter / X">𝕏</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Product</h4>
+      <div class="footer__links">
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <div class="footer__links">
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Legal</h4>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="current-year">2026</span> TalentFlow AI. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Status</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/darkmode.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/accordion.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/form.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
